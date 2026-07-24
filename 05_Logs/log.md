@@ -1,5 +1,14 @@
 # 작업 로그
 
+## [2026-07-24] maint | 자산 배치 정책 정합화 (캐릭터 시트 통합)
+
+- 자산 위치 정책 확정 후 CONVENTIONS 정합화 + 파일 이동
+- 정책: 변환 이미지는 `_figures/`, 제작 자산은 제작층 관리(캐릭터 시트는 `01_캐릭터/assets/` 통합, 컷 이미지/클립은 컷별 board/video co-location), 루트 `assets/`는 횡단 공용 자산 전용
+- 통합 폴더명은 `_assets`가 아니라 `assets`로 결정 (CONVENTIONS §6 `_xxx/` read-only 규칙 충돌 회피)
+- 파일 이동: 사용자가 각 캐릭터 폴더에 추가한 `char_<이름>_sheet_v01.png` 4장을 `10_Production/01_캐릭터/assets/`로 이동
+- 폴더 정리: 빈 per-character assets/ 4개 제거, 주인공/assets/.gitkeep 제거
+- 수정 문서: `CONVENTIONS.md`(§2 트리에 10_Production 추가, 바이너리 규칙을 자산 배치 정책으로 개정), 캐릭터 5인 노트(서리/한나/묘연/새란/주인공) 이미지 경로를 `../assets/`로 갱신
+
 ## [2026-07-24] update | 캐릭터 외형 프롬프트 v01과 공통 화풍 확정
 
 - 화풍 확정: 밝고 채도 높은 서브컬처 가챠 애니 풍(블루 아카이브, 원신 계열), 영어 프롬프트
