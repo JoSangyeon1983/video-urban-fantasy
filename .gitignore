@@ -1,0 +1,7 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Obsidian workspace cache (churny, machine-local)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
