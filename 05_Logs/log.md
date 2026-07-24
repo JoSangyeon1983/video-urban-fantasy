@@ -1,5 +1,13 @@
 # 작업 로그
 
+## [2026-07-24] maint | 폴더 순서 정리 (10_Production → 04_Production, 빈 04_Projects 제거)
+
+- 사용자 결정: 산출물(Production)이 처리 기록(Logs/작업노트)보다 앞에 오게 함. 순서: 지식(00~03) → Production(04) → Logs(05)/작업노트(06)
+- `git mv 10_Production 04_Production`, 빈 `04_Projects/`(.gitkeep만) 제거. `_archive` 개념은 `04_Production/_archive/`로 접음(Production이 결과물 홈 겸함)
+- 참조 갱신: `CONVENTIONS`(§2 트리, 자산 배치 정책, 결과물/작업노트 분리, §3.7 L3, §4.3, §6, § 표기 보존), `AGENTS`(§4), `02_HowTo/캐릭터시트 프롬프트 작성법`(자산 경로 3건). wikilink는 파일명 기반이라 무영향
+- log.md 과거 항목의 `10_Production` 경로는 당시 이력이라 그대로 보존(§ 표기, _archive 링크 보존 원칙과 동일)
+- 운영 메타 변경이라 외부 검토 면제
+
 ## [2026-07-24] update | v03 프롬프트를 공통 블록 병합 단일 복붙본으로 정리 (cycle-exempt)
 
 - 사용자 워크플로 개선: 공통 블록 + 고유 구문을 각자 복붙하던 방식 → 캐릭터 v03에 공통 블록을 병합해 "캐릭터당 한 번 복사"로 끝나게 함
