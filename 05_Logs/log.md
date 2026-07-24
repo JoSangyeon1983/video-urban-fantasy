@@ -1,5 +1,13 @@
 # 작업 로그
 
+## [2026-07-24] update | 캐릭터 외형 프롬프트 v01과 공통 화풍 확정
+
+- 화풍 확정: 밝고 채도 높은 서브컬처 가챠 애니 풍(블루 아카이브, 원신 계열), 영어 프롬프트
+- `스타일가이드` 정식화: §1 화풍, §2 색감/조명(캐릭터별 색 온도), §3 프롬프트 공통 구문(영어 블록) 채움. status stub→draft
+- 캐릭터 4인 `2.1 v01` 프롬프트 이력에 캐릭터별 외형 고유 구문 기록. 공통 블록은 스타일가이드 정본을 앞에 붙여 사용하는 방식
+- 수정 문서: `10_Production/00_기획/스타일가이드.md`, `10_Production/01_캐릭터/서리, 한나, 묘연, 새란`
+- 새 wikilink: 각 캐릭터 v01 → `[[스타일가이드#3. 프롬프트 공통 구문]]`, 스타일가이드 §2 → 캐릭터 4인
+
 ## [2026-07-24] review | Codex 외부 검토(needs-attention) G2 반영
 
 - 저장소 git 초기화 후 원격(github.com/JoSangyeon1983/video-urban-fantasy) 연결, baseline과 feat/characters 2커밋 푸시. feat/characters를 main 기준 adversarial-review
