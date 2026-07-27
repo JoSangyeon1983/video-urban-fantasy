@@ -1,5 +1,15 @@
 # 작업 로그
 
+## [2026-07-27] update | v06 전원 개정: 화풍 표류 정정 + 새란 가슴 하향 + 한나 체형 복구
+
+- 사용자 v05 반려 3건: 새란 가슴 과대(부자연), 새란 체형 가이드 이탈, 한나 둔중화, 그리고 그림체 전반이 레퍼런스에서 이탈
+- 원인 진단(루트 assets 스타일 레퍼런스 3장 + v04 대조): "voluptuous", "dramatically large" 등 픽업 유인 어휘가 가슴만이 아니라 선 굵기/피부 광택/체형 질량/얼굴 연령까지 끌고 감. 가슴 강조 어휘가 없던 서리만 톤 유지된 것이 결정적 단서
+- `스타일가이드` §3 공통 구문 v06 앵커: delicate thin lineart, matte flat cel shading(피부 광택 금지), slender willowy + 앳된 얼굴, never pin-up/overly mature 네거티브. 개정 사유 문단과 금칙어(voluptuous, dramatically large) 명문화
+- 4인 v06 신설(사용자 결정, 묘연은 v05 결번으로 정렬): 서리 고유 구문 v05 동일, 새란 가슴 하향(large full kept natural, never exaggerated), 한나 체형 복구(toned athletic, light on her feet, slim waist, full sporty bust, never thick or heavy), 묘연 고유 구문 v04 동일
+- `새란` §1.1 가슴 "매우 큼" → "큼 (자연스러운 볼륨)", `스타일가이드` §5 가슴 크기순과 라인업 프롬프트 원복
+- `캐릭터시트 프롬프트 작성법` §3: 생성 시 스타일 레퍼런스 이미지 1장 첨부를 표준 절차로 추가 (텍스트만으로는 화풍 표류, v05 실증)
+- 검증: lint 발견 0건, 넘버링 어긋남 0건, v06 프롬프트 본문 금칙어 0건 (이력 블록 잔존은 정상)
+
 ## [2026-07-27] update | v05 시트 3장 배치 + 작성자 1차 검수 (통과 후보)
 
 - 사용자가 v05 시트 3장 배치: `char_서리/새란/한나_sheet_v05.png`. 파일명 규약 일치 확인, 노트의 "(생성 후 배치)" 표기 제거
