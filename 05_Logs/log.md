@@ -1,5 +1,14 @@
 # 작업 로그
 
+## [2026-07-27] maint | 위키 자동화 스크립트 도입 (원본 프로젝트 이식분 정리)
+
+- 사용자가 원본 프로젝트에서 옮긴 scripts/ 7개 파일 중 이 프로젝트에 필요한 3개만 유지: `wiki_lint.mjs`, `wiki_number.mjs`, `hooks/pre-commit`
+- 삭제 4건: `migrate_secref.mjs`(§ 참조 일회성 마이그레이션, 이 저장소엔 대상 없음), `import-doc.mjs`(HWPX/DOCX 변환 파이프라인, 외부 정본 없는 프로젝트라 불필요 + 의존 스크립트 `assets/extract_hwpx.py` 부재), `md_to_docx.py`(기획서 docx 내보내기, 제안서 과제 전용), `__pycache__/`
+- 유지 스크립트의 옛 프로젝트 흔적 정정: `04_Projects/_archive/` → `04_Production/_archive/` 경로, 존재하지 않는 옛 문서 예외 목록(시범콘텐츠 검토 패킷 등) 제거
+- pre-commit 훅 설치: `git config core.hooksPath scripts/hooks`
+- lint 첫 실행이 잡은 가운뎃점 error 2건 즉시 정정: `묘연` §2.3, `한나` §2.3 변경 사항 줄 (목록 구분을 쉼표로, 색 쌍은 슬래시로). 최종 error 0건, 넘버링 어긋남 0건
+- 잔여 warning 31건: AGENTS/CONVENTIONS가 참조하는 미작성 문서([[반복 결함 카탈로그]], [[codex 검수 포커스]] 등) stub link. 규칙 경량화 결정과 함께 처리 예정
+
 ## [2026-07-24] update | v04 캐릭터 시트 이미지 4장 배치 (디자인 검토용)
 
 - 사용자가 v04 프롬프트로 생성한 캐릭터 시트 4장을 `04_Production/01_캐릭터/assets/`에 배치
